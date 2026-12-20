@@ -1,0 +1,16 @@
+{
+  "name": "Sealed Nectar Academy School Management System",
+  "short_name": "SNA SMS",
+  "description": "Sealed Nectar Academy: admin, teacher, student and parent portals.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FDF8EE",
+  "theme_color": "#0B4F3C",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
